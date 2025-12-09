@@ -1,4 +1,5 @@
 Ángel Ganivet
+<<<<<<< HEAD
 Miguel de Unamuno <----
 Enrique de Mesa
 Ramiro de Maeztu <----
@@ -7,4 +8,14 @@ Antonio Machado <----
 Pío Baroja <----
 Ricardo Baroja
 Ramón María del Valle-Inclán <----
+=======
+**Miguel de Unamuno**
+Enrique de Mesa
+Ramiro de Maeztu
+Azorín
+Antonio Machado
+**Pío Baroja**
+Ricardo Baroja
+**Ramón María del Valle-Inclán**
+>>>>>>> bug1
 Ramón Menéndez Pidal
